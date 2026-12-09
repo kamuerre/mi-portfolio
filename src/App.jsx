@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import EmbedUtilidad from "./components/EmbedUtilidad";
 
 import Home from "./pages/Home";
 import SobreMi from "./pages/SobreMi";
@@ -9,7 +10,6 @@ import Proyectos from "./pages/Proyectos";
 import Certificados from "./pages/Certificados";
 import Cv from "./pages/Cv";
 import Contacto from "./pages/Contacto";
-import QaMails from "./pages/QaMails";
 
 export default function App() {
   return (
@@ -26,7 +26,39 @@ export default function App() {
               <Route path="/certificados" element={<Certificados />} />
               <Route path="/cv" element={<Cv />} />
               <Route path="/contacto" element={<Contacto />} />
-              <Route path="/utilidades/qa-mails" element={<QaMails />} />
+
+              {/* Utilidades ocultas */}
+              <Route
+                path="/utilidades/qa-mails"
+                element={
+                  <EmbedUtilidad
+                    src="https://qa-mails-soporte-programas.netlify.app/"
+                    title="Generador de Mails QA — Equipo ANSES"
+                  />
+                }
+              />
+              <Route
+                path="/utilidades/firmas-av"
+                element={
+                  <EmbedUtilidad
+                    src="https://kamuerre.github.io/firmasAV/"
+                    title="Generador de Firmas — América Virtual"
+                    maxWidth="900px"
+                    minHeight="820px"
+                  />
+                }
+              />
+              <Route
+                path="/utilidades/enlaces-equipo"
+                element={
+                  <EmbedUtilidad
+                    src="https://enlaces-equipos.netlify.app/"
+                    title="Gestor de Enlaces del Equipo"
+                    maxWidth="1024px"
+                    minHeight="840px"
+                  />
+                }
+              />
             </Routes>
           </div>
         </main>
