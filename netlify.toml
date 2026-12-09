@@ -1,40 +1,4 @@
 [[redirects]]
-  from = "/utilidades/.netlify/functions/login"
-  to = "https://qa-mails-soporte-programas.netlify.app/.netlify/functions/login"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/.netlify/functions/login"
-  to = "https://qa-mails-soporte-programas.netlify.app/.netlify/functions/login"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/utilidades/styles.css"
-  to = "https://qa-mails-soporte-programas.netlify.app/styles.css"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/utilidades/app.js"
-  to = "https://qa-mails-soporte-programas.netlify.app/app.js"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/utilidades/qa-mails"
-  to = "https://qa-mails-soporte-programas.netlify.app/"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/utilidades/qa-mails/*"
-  to = "https://qa-mails-soporte-programas.netlify.app/:splat"
-  status = 200
-  force = true
-
-[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
