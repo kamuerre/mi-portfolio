@@ -11,6 +11,12 @@
   force = true
 
 [[redirects]]
+  from = "/utilidades/qa-mails"
+  to = "https://qa-mails-soporte-programas.netlify.app/"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/utilidades/qa-mails/*"
   to = "https://qa-mails-soporte-programas.netlify.app/:splat"
   status = 200
