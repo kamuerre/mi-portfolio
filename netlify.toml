@@ -1,0 +1,22 @@
+[[redirects]]
+  from = "/utilidades/.netlify/functions/login"
+  to = "https://qa-mails-soporte-programas.netlify.app/.netlify/functions/login"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/.netlify/functions/login"
+  to = "https://qa-mails-soporte-programas.netlify.app/.netlify/functions/login"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/utilidades/qa-mails/*"
+  to = "https://qa-mails-soporte-programas.netlify.app/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
