@@ -9,6 +9,7 @@ import Proyectos from "./pages/Proyectos";
 import Certificados from "./pages/Certificados";
 import Cv from "./pages/Cv";
 import Contacto from "./pages/Contacto";
+import QaMails from "./pages/QaMails";
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
               <Route path="/certificados" element={<Certificados />} />
               <Route path="/cv" element={<Cv />} />
               <Route path="/contacto" element={<Contacto />} />
+              <Route path="/utilidades/qa-mails" element={<QaMails />} />
             </Routes>
           </div>
         </main>
